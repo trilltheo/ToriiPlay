@@ -46,4 +46,4 @@ python -m PyInstaller --clean --noconfirm ToriiPlay.spec
 
 ## Лицензия
 
-MIT
+[GPL-3.0](LICENSE)
