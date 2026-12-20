@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# Local runtime state & portable binaries
+toriiplay_data.json
+anidesk_data.json
+bin/
+*.log
+*.tmp
