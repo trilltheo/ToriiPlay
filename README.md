@@ -1,6 +1,14 @@
-# ToriiPlay
+<p align="center">
+  <img src="assets/toriiplay.png" width="112" alt="ToriiPlay" />
+</p>
 
-Десктопный клиент для просмотра аниме под Windows на базе парсеров [anicli-api](https://github.com/vypivshiy/anicli-api).
+<h1 align="center">ToriiPlay</h1>
+
+<p align="center">
+  Десктопный клиент для просмотра аниме под Windows на базе парсеров <a href="https://github.com/vypivshiy/anicli-api">anicli-api</a>.
+</p>
+
+![ToriiPlay](assets/screenshot.png)
 
 ## Скачать
 
